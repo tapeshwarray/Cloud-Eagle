@@ -1,0 +1,2 @@
+spring.profiles.active=prod
+mongo.uri=${MONGO_URI}

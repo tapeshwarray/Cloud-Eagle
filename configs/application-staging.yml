@@ -1,0 +1,2 @@
+spring.profiles.active=staging
+mongo.uri=${MONGO_URI}
